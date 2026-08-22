@@ -1,6 +1,6 @@
 # AI Tax Helper Product Guide
 
-Static tutorial page for prospective CA/CS users and moderated UX-feedback sessions. It maps every current implementation-grounded flow in `docs/app-behavior.md`, including advanced Client Detail review panels, operational controls, and their intentional no-submit/no-send boundaries.
+Static tutorial page for prospective CA/CS users and moderated UX-feedback sessions. It maps every current implementation-grounded flow in `docs/app-behavior.md`, including new-client and existing-client end-to-end ITR/GST combinations, advanced Client Detail review panels, operational controls, and their intentional no-submit/no-send boundaries.
 
 Public site: <https://meharajm.github.io/ai-tax-helper-guide/> (published from the dedicated public `ai-tax-helper-guide` repository).
 
