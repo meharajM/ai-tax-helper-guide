@@ -2,7 +2,7 @@
 
 Static tutorial page for prospective CA/CS users and moderated UX-feedback sessions. It maps every current implementation-grounded flow in `docs/app-behavior.md`, including advanced Client Detail review panels, operational controls, and their intentional no-submit/no-send boundaries.
 
-Public site: <https://ai-worker-team.github.io/ai-tax-helper-guide/> (published from the dedicated public `ai-tax-helper-guide` repository).
+Public site: <https://meharajm.github.io/ai-tax-helper-guide/> (published from the dedicated public `ai-tax-helper-guide` repository).
 
 Open `index.html` directly, or serve this folder as a static site:
 
