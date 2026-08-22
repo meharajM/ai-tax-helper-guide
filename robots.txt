@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ai-worker-team.github.io/ai-tax-helper-guide/sitemap.xml

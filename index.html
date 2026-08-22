@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AI Tax Helper guide for CA and CS practice teams: client onboarding, evidence review, Income Tax, GST reconciliation, filing workpapers, portal handoff, deadlines, money follow-up, and UX feedback tasks.">
+  <meta name="keywords" content="CA practice workflow, CS practice workflow, Indian tax software guide, Income Tax filing review, GST reconciliation, client onboarding, tax workpapers, UX testing">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="theme-color" content="#11262d">
+  <link rel="canonical" href="https://ai-worker-team.github.io/ai-tax-helper-guide/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI Tax Helper">
+  <meta property="og:title" content="AI Tax Helper Guide | CA &amp; CS Practice Workflow Tutorial">
+  <meta property="og:description" content="A screenshot-led, implementation-grounded tutorial for evaluating AI Tax Helper across client files, Income Tax, GST, portal handoff, and practice operations.">
+  <meta property="og:url" content="https://ai-worker-team.github.io/ai-tax-helper-guide/">
+  <meta property="og:image" content="https://ai-worker-team.github.io/ai-tax-helper-guide/screenshots/02-practice-desk.png">
+  <meta property="og:image:alt" content="AI Tax Helper Practice Desk screenshot">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI Tax Helper Guide | CA &amp; CS Practice Workflow Tutorial">
+  <meta name="twitter:description" content="Screenshot-led guide to AI Tax Helper workflows and UX feedback sessions.">
+  <meta name="twitter:image" content="https://ai-worker-team.github.io/ai-tax-helper-guide/screenshots/02-practice-desk.png">
+  <title>AI Tax Helper Guide | CA &amp; CS Practice Workflow Tutorial</title>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "AI Tax Helper Guide: CA and CS Practice Workflow Tutorial",
+      "description": "Implementation-grounded, screenshot-led guide to AI Tax Helper for client onboarding, evidence review, Income Tax, GST, filing workpapers, portal handoff, and UX feedback.",
+      "url": "https://ai-worker-team.github.io/ai-tax-helper-guide/",
+      "image": ["https://ai-worker-team.github.io/ai-tax-helper-guide/screenshots/02-practice-desk.png"],
+      "dateModified": "2026-08-22",
+      "inLanguage": "en-IN",
+      "isAccessibleForFree": true,
+      "author": { "@type": "Organization", "name": "AI Tax Helper" },
+      "publisher": { "@type": "Organization", "name": "AI Tax Helper" },
+      "about": [
+        "Chartered accountant practice workflow",
+        "Company secretary practice workflow",
+        "Income Tax review",
+        "GST reconciliation",
+        "Tax UX research"
+      ]
+    }
+  </script>
+  <style>
+    :root {
+      --ink: #14242b;
+      --muted: #5e7078;
+      --line: #d7e1e4;
+      --paper: #f7faf9;
+      --card: #ffffff;
+      --teal: #008f91;
+      --teal-dark: #00696d;
+      --teal-soft: #d9f1ef;
+      --amber: #ad6500;
+      --amber-soft: #fff0d5;
+      --shadow: 0 18px 50px rgba(20, 36, 43, .08);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font: 15px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    a { color: var(--teal-dark); }
+    code, kbd { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .shell { display: grid; grid-template-columns: 280px minmax(0, 1fr); min-height: 100vh; }
+    .sidebar {
+      position: sticky; top: 0; height: 100vh; overflow-y: auto;
+      padding: 28px 20px; background: #11262d; color: #e8f3f2;
+    }
+    .brand { display: flex; gap: 11px; align-items: center; margin-bottom: 30px; font-weight: 800; letter-spacing: -.02em; }
+    .brand-mark { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; background: var(--teal); color: white; }
+    .eyebrow { color: #8dc9c5; font-size: 11px; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; }
+    .sidebar nav { display: grid; gap: 5px; margin-top: 12px; }
+    .sidebar nav a { padding: 8px 10px; border-radius: 8px; color: #c4d8d8; text-decoration: none; font-size: 13px; }
+    .sidebar nav a:hover, .sidebar nav a:focus { background: rgba(255,255,255,.1); color: white; outline: none; }
+    .side-note { margin-top: 30px; padding: 14px; border: 1px solid rgba(141,201,197,.24); border-radius: 12px; color: #b9cdce; font-size: 12px; }
+    main { min-width: 0; }
+    .hero { padding: 72px clamp(24px, 6vw, 90px) 48px; background: linear-gradient(135deg, #e1f5f1, #f7faf9 58%); border-bottom: 1px solid var(--line); }
+    .hero h1 { max-width: 780px; margin: 12px 0 18px; font-size: clamp(34px, 5vw, 64px); line-height: 1.03; letter-spacing: -.055em; }
+    .hero p { max-width: 760px; margin: 0; color: var(--muted); font-size: 18px; }
+    .hero-meta { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 25px; }
+    .pill, .status { display: inline-flex; align-items: center; gap: 6px; padding: 5px 9px; border-radius: 999px; font-size: 12px; font-weight: 750; }
+    .pill { background: white; border: 1px solid var(--line); color: var(--muted); }
+    .status { background: var(--teal-soft); color: var(--teal-dark); }
+    .status.review { background: var(--amber-soft); color: var(--amber); }
+    .content { max-width: 1180px; padding: 48px clamp(24px, 6vw, 90px) 100px; }
+    section { scroll-margin-top: 26px; margin: 0 0 66px; }
+    h2 { margin: 0 0 12px; font-size: 30px; line-height: 1.15; letter-spacing: -.035em; }
+    h3 { margin: 26px 0 8px; font-size: 20px; letter-spacing: -.02em; }
+    h4 { margin: 0 0 8px; font-size: 15px; }
+    .lede { max-width: 780px; margin: 0 0 22px; color: var(--muted); font-size: 17px; }
+    .callout { margin: 20px 0; padding: 17px 19px; border-left: 4px solid var(--teal); border-radius: 0 12px 12px 0; background: var(--teal-soft); }
+    .callout.warn { border-color: var(--amber); background: var(--amber-soft); }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .card { padding: 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); box-shadow: var(--shadow); }
+    .card p:last-child, .card ul:last-child, .card ol:last-child { margin-bottom: 0; }
+    .steps { counter-reset: step; display: grid; gap: 10px; padding: 0; list-style: none; }
+    .steps li { position: relative; padding: 13px 16px 13px 50px; border: 1px solid var(--line); border-radius: 11px; background: var(--card); }
+    .steps li::before { counter-increment: step; content: counter(step); position: absolute; left: 15px; top: 13px; display: grid; place-items: center; width: 23px; height: 23px; border-radius: 50%; background: var(--teal); color: white; font-size: 12px; font-weight: 800; }
+    ul, ol { padding-left: 23px; }
+    .screen { margin: 22px 0; overflow: hidden; border: 1px solid var(--line); border-radius: 15px; background: #eaf0ef; box-shadow: var(--shadow); }
+    .screen img { display: block; width: 100%; height: auto; }
+    .caption { padding: 9px 13px; color: var(--muted); background: white; font-size: 12px; }
+    .feedback { margin-top: 18px; padding: 18px; border: 1px dashed #a8c5c3; border-radius: 13px; background: #f3fbfa; }
+    .feedback strong { display: block; margin-bottom: 5px; }
+    .feedback p { margin: 0; color: var(--muted); font-size: 13px; }
+    .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: white; }
+    table { width: 100%; border-collapse: collapse; min-width: 620px; }
+    th, td { padding: 12px 14px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    th { color: var(--muted); background: #eef5f3; font-size: 12px; text-transform: uppercase; letter-spacing: .07em; }
+    tr:last-child td { border-bottom: 0; }
+    textarea, input, select { width: 100%; padding: 11px 12px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); font: inherit; }
+    textarea { min-height: 170px; resize: vertical; }
+    label { display: block; margin: 14px 0 6px; font-weight: 700; font-size: 13px; }
+    button { cursor: pointer; padding: 10px 14px; border: 0; border-radius: 9px; background: var(--teal); color: white; font: inherit; font-weight: 800; }
+    button.secondary { background: #e7f0ef; color: var(--teal-dark); }
+    .button-row { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 14px; }
+    .small { color: var(--muted); font-size: 13px; }
+    .coverage td:first-child { font-weight: 750; }
+    .coverage .state { color: var(--teal-dark); font-weight: 750; }
+    .footer { padding-top: 28px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+    @media (max-width: 860px) {
+      .shell { display: block; }
+      .sidebar { position: static; height: auto; padding: 18px 20px; }
+      .sidebar nav { display: flex; overflow-x: auto; margin-top: 8px; }
+      .sidebar nav a { white-space: nowrap; }
+      .side-note { display: none; }
+      .hero { padding-top: 44px; }
+      .grid, .grid.three { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" aria-label="Guide navigation">
+      <div class="brand"><span class="brand-mark">⚖</span><span>AI Tax Helper</span></div>
+      <div class="eyebrow">User guide</div>
+      <nav>
+        <a href="#start">Start here</a>
+        <a href="#tour">First-run tour</a>
+        <a href="#practice-desk">Practice Desk</a>
+        <a href="#quick-access">Quick access & AI</a>
+        <a href="#clients">Clients & onboarding</a>
+        <a href="#client-detail">Client Detail</a>
+        <a href="#documents">Documents</a>
+        <a href="#income-tax">Income Tax</a>
+        <a href="#filing-review">Filing & workpapers</a>
+        <a href="#gst">GST</a>
+        <a href="#portal">Portal & requests</a>
+        <a href="#operations">Client operations</a>
+        <a href="#settings">Settings & safety</a>
+        <a href="#coverage">Complete coverage</a>
+        <a href="#feedback">Give feedback</a>
+      </nav>
+      <div class="side-note">Built for guided feedback sessions with CA, CS, and practice-operations users. Screenshots use synthetic data only.</div>
+    </aside>
+
+    <main>
+      <header class="hero" id="start">
+        <div class="eyebrow">Product guide · feedback edition</div>
+        <h1>Learn the practice workflow, then tell us where it breaks.</h1>
+        <p>Use this guide as a tutorial for AI Tax Helper and as a script for user-feedback sessions. Each section explains the user goal, the shortest path through the app, what should happen, and what to ask a potential user.</p>
+        <div class="hero-meta">
+          <span class="pill">CA / CS practice teams</span>
+          <span class="pill">Local-first work files</span>
+          <span class="pill">Last verified: 22 Aug 2026</span>
+          <span class="status">Synthetic screenshots</span>
+        </div>
+      </header>
+
+      <div class="content">
+        <section>
+          <div class="callout"><strong>How to use this guide</strong><br>For a demo, follow the steps in order. For research, give a participant only the “User goal” and observe whether they discover the path without coaching. Capture hesitation, wrong turns, terminology confusion, and any point where they ask whether an action files, sends, syncs, or changes official records.</div>
+          <div class="grid">
+            <div class="card"><h3>What the app is</h3><p>A local practice workbench for client dossiers, evidence review, documents, filing preparation, reconciliation, deadlines, money follow-up, and manual portal handoff.</p></div>
+            <div class="card"><h3>What it is not</h3><p>It does not silently submit returns, pay government dues, send client messages, automate OTP/CAPTCHA, or turn AI suggestions into statutory truth.</p></div>
+          </div>
+        </section>
+
+        <section id="tour">
+          <h2>1. First-run orientation</h2>
+          <p class="lede">The first launch offers a short orientation or lets the user open their files immediately. The tour is replayable from Settings.</p>
+          <div class="screen"><img src="screenshots/00-first-run-decision.png" alt="AI Tax Helper first-run welcome dialog with orientation and open-files choices"><div class="caption">First-run decision: start the orientation or open files.</div></div>
+          <div class="grid">
+            <div class="card"><h3>User goal</h3><p>Understand what the app is for without committing to a long setup.</p><h4>Steps</h4><ol class="steps"><li>Choose <strong>Start 3-minute orientation</strong>.</li><li>Review the optional practice profile.</li><li>Continue, skip, or open files.</li></ol></div>
+            <div class="card"><h3>Expected result</h3><p>The micro-tour covers Practice Desk, Clients, Income Tax/GST mode, Command Palette, and AI Copilot in five steps or fewer.</p><div class="feedback"><strong>Ask the participant</strong><p>“What do you think this app will help you do?” “What would you expect to happen after choosing Open my files?”</p></div></div>
+          </div>
+          <div class="screen"><img src="screenshots/01-first-run-profile.png" alt="AI Tax Helper optional practice profile form"><div class="caption">Optional practice profile: practice type, focus, name, and ICAI membership number.</div></div>
+        </section>
+
+        <section id="practice-desk">
+          <h2>2. Practice Desk</h2>
+          <p class="lede">Practice Desk is the control room: what needs attention, which files are blocked, and what should happen next.</p>
+          <div class="screen"><img src="screenshots/02-practice-desk.png" alt="AI Tax Helper Practice Desk with status overview and operations table"><div class="caption">Practice Desk: status, throughput, deadline, money, filters, search, and next actions.</div></div>
+          <div class="grid">
+            <div class="card"><h3>Steps</h3><ol class="steps"><li>Review the status overview and urgent counters.</li><li>Choose an Income Tax or GST period.</li><li>Use workflow filters such as Needs attention, Review, Blocked, Money, or Notices.</li><li>Search for a client and open the relevant work file.</li></ol></div>
+            <div class="card"><h3>Expected result</h3><p>Each client row gives a compact workflow, filing state, money signal, owner, evidence count, open loops, and deterministic next action.</p><div class="feedback"><strong>Ask the participant</strong><p>“If you had 20 files, where would you start?” “Which signal feels most trustworthy?” “What is missing before you would act?”</p></div></div>
+          </div>
+          <div class="grid" style="margin-top:18px">
+            <div class="card"><h3>Operations & reports</h3><p>Use the read-only Collaboration Workbench, Money Ops Command Center, workload outlook, firm-report strip, and filterable queues to prioritise existing local work. Queue actions focus the existing Desk; they do not assign people, notify clients, or sync a practice.</p></div>
+            <div class="card"><h3>Season tools</h3><p>Bulk Client Import previews CSV/XLSX or pasted tabular rows before selected reviewed rows are written. Bulk Season Operations always previews rollover/checklist or assignment/status changes before commit. The Document Request Matrix and Communication Drafts are review and copy-only tools.</p></div>
+          </div>
+          <div class="callout warn"><strong>Interpretation boundary</strong><br>Practice Desk is an operational review surface. It does not certify that a return is ready, a deadline is legally current, or a payment has been made.</div>
+        </section>
+
+        <section id="quick-access">
+          <h2>3. Quick access, search, and AI Copilot</h2>
+          <p class="lede">The Command Palette is the fastest way to move between work surfaces. It can also run a local, read-only search. AI Copilot is optional review assistance, not a source of tax truth.</p>
+          <div class="screen"><img src="screenshots/11-command-palette.png" alt="AI Tax Helper Command Palette showing navigation, AI Copilot, and guided-tour commands"><div class="caption">Command Palette: shortcuts, navigation, tours, and the entry point for local search.</div></div>
+          <div class="grid">
+            <div class="card"><h3>Command Palette & global search</h3><ol class="steps"><li>Press <kbd>⌘K</kbd>.</li><li>Choose a navigation command or type at least two characters to search local work.</li><li>Open the matching client, document, money item, notice, filing, Income Tax, GST, or Practice Desk surface.</li></ol><p>The search shows masked identifiers and document basenames; it does not index credentials, secret notes, raw document text, or create a new workflow state.</p></div>
+            <div class="card"><h3>AI Copilot</h3><ol class="steps"><li>Select <strong>Start new conversation</strong>.</li><li>For client-period evidence, explicitly opt in to the cited scope.</li><li>Review the response, citations, and local audit outcome before relying on it.</li></ol><p>Only a non-empty, correctly scoped, cited response is treated as grounded review evidence. Copilot remains read-only: it does not accept facts, alter filings, or make statutory conclusions.</p></div>
+          </div>
+          <div class="feedback"><strong>Ask the participant</strong><p>“What do you think the search can see?” “Would you know when Copilot has enough evidence to be useful?” “Which term would you type to find a notice or payment?”</p></div>
+        </section>
+
+        <section id="clients">
+          <h2>4. Clients and onboarding</h2>
+          <p class="lede">Clients is the registry and the starting point for creating a new client work file.</p>
+          <div class="screen"><img src="screenshots/03-client-workspace.png" alt="AI Tax Helper Client Workspace registry"><div class="caption">Client Workspace: search, lane filter, registry, and onboarding entry point.</div></div>
+          <div class="grid">
+            <div class="card"><h3>Open an existing client</h3><ol class="steps"><li>Select <strong>Clients</strong> in the sidebar.</li><li>Search by client, masked PAN/GSTIN, or workflow.</li><li>Open the client row to enter Client Detail.</li></ol></div>
+            <div class="card"><h3>Start onboarding</h3><ol class="steps"><li>Select <strong>Onboard Client</strong>.</li><li>Choose taxpayer type and purpose.</li><li>Complete Shape, Evidence, Review, and Requirements.</li><li>Save only after validation and gap review.</li></ol></div>
+          </div>
+          <div class="screen"><img src="screenshots/04-onboard-client.png" alt="AI Tax Helper onboarding dossier composer"><div class="caption">Onboard Client: dossier composer with Shape, Evidence, Review, and Requirements steps.</div></div>
+          <div class="callout"><strong>Typical workflow outcomes</strong><br>Clean salaried cases can route to ITR-1; foreign assets or other facts can escalate; self-employed cases can route to ITR-4 or ITR-3; company cases can route to ITR-6. Treat suggestions as advisory until the dossier and requirements are reviewed.</div>
+          <div class="feedback"><strong>Ask the participant</strong><p>“Which field would you want to import from a document?” “What would make you trust or reject the suggested return type?” “Which validation message needs clearer wording?”</p></div>
+        </section>
+
+        <section id="client-detail">
+          <h2>5. Client Detail and work-file review</h2>
+          <p class="lede">Client Detail is the period-scoped work file. It brings identity, workflow, evidence, documents, filing control, ownership, money, deadlines, notices, promises, and review packets together.</p>
+          <div class="screen"><img src="screenshots/05-client-detail.png" alt="AI Tax Helper Client Detail work file"><div class="caption">Client Detail: selected client, filing period, workflow summary, gaps, ownership, and filing-edge review.</div></div>
+          <div class="screen"><img src="screenshots/12-demo-client-work-file.png" alt="AI Tax Helper Client Detail fictional demo work file"><div class="caption">Anatomy-tour demo work file: clearly labelled fictional data makes the full client-file workflow safe to explore.</div></div>
+          <ol class="steps"><li>Select the filing type and period from the header.</li><li>Review Client Summary, open gaps, ownership, and filing-edge readiness.</li><li>Use the Workflow and Documents tabs to move from review to evidence.</li><li>Open lower panels as needed: Filing Control, Filing Pack, Money, Deadlines, Notices, Promises, Relationship Memory, and Workpaper Binder.</li></ol>
+          <div class="grid">
+            <div class="card"><h3>Evidence and facts</h3><p>Accepting evidence may update normalized dossier facts. Rejected or ambiguous evidence remains reviewable and auditable. Clearing a fact reopens related requirements.</p></div>
+            <div class="card"><h3>Filing preparation</h3><p>Filing Pack and CA Review Workbench produce local review material and handoff checklists. Official submission remains manual.</p></div>
+          </div>
+          <div class="feedback"><strong>Ask the participant</strong><p>“What is the next action from this screen?” “Can you tell which period is active?” “Which panel would you expect to find evidence, money, or notices in?”</p></div>
+        </section>
+
+        <section id="documents">
+          <h2>6. Documents and evidence</h2>
+          <p class="lede">Documents is an ingestion registry, not just a file picker. It stores local source documents, parses supported formats, and keeps evidence traceable.</p>
+          <div class="screen"><img src="screenshots/07-documents.png" alt="AI Tax Helper Documents ingestion registry"><div class="caption">Documents: local ingestion registry, filters, parser status, and document records.</div></div>
+          <ol class="steps"><li>Open <strong>Documents</strong>.</li><li>Select a local PDF, text, CSV, JSON, XLSX, ZIP text bundle, or Tally XML file.</li><li>Choose the client and filing-period context when prompted.</li><li>Wait for parsing to complete.</li><li>Review rows, source metadata, citations, and warnings before using the document.</li><li>For Income Tax, explicitly choose <strong>Tax Draft</strong> or <strong>Refresh Draft</strong>; upload alone does not create statutory truth.</li></ol>
+          <div class="callout warn"><strong>Evidence safety</strong><br>Ambiguous invoice parties, prompt-injection-like text, conflicting values, and unsupported facts should remain visible as review signals. They must not silently become authoritative dossier values.</div>
+          <div class="feedback"><strong>Ask the participant</strong><p>“What do you think happened after upload?” “Where would you look for the source row behind this value?” “What warning would stop you from accepting the extraction?”</p></div>
+        </section>
+
+        <section id="income-tax">
+          <h2>7. Income Tax preparation</h2>
+          <p class="lede">Income Tax combines source evidence, extracted facts, gaps, and tax-engine comparisons for CA review.</p>
+          <div class="screen"><img src="screenshots/08-income-tax.png" alt="AI Tax Helper Income Tax workspace"><div class="caption">Income Tax workspace: source context, extracted facts, gaps, editable review fields, and regime comparison.</div></div>
+          <ol class="steps"><li>Select a client work file first.</li><li>Open <strong>Income Tax</strong>.</li><li>Review the source document and extracted evidence summary.</li><li>Resolve or annotate extraction gaps.</li><li>Compare New Regime and Old Regime outputs when enough reviewed facts exist.</li><li>Return to Client Detail for filing control, preparation object, and CA review packet.</li></ol>
+          <div class="callout"><strong>What the output means</strong><br>Computed tax is based on available structured facts and installed tax rules. Missing FX, conflicting sources, unsupported years, or unresolved review items should remain explicit and block overconfident conclusions.</div>
+          <div class="feedback"><strong>Ask the participant</strong><p>“Which number would you verify outside the app?” “Can you distinguish extracted evidence from computed output?” “What would you need before approving a filing pack?”</p></div>
+        </section>
+
+        <section id="filing-review">
+          <h2>8. Income Tax filing, review, and workpapers</h2>
+          <p class="lede">Client Detail turns a selected Income Tax period into an explicit, evidence-backed review file. The controls make incomplete work visible; they never file on the CA’s behalf.</p>
+          <div class="screen"><img src="screenshots/13-filing-control.png" alt="AI Tax Helper Filing Control panel for a fictional client"><div class="caption">Filing Control: explicit blockers, approval, acknowledgement, verification, delivery-review, and portal-handoff signals for a selected period.</div></div>
+          <ol class="steps"><li>Select the correct ITR period in Client Detail and create Filing Control only when the work file is ready to be opened.</li><li>Resolve visible requirements, filing blockers, proof gaps, money gaps, notices, and portal-handoff checklist items.</li><li>Record approval, filed status, acknowledgement, and verification as distinct evidence-backed events. Use revised-return history only when it applies.</li><li>Generate and review local preparation material before any CA-controlled manual portal work.</li></ol>
+          <div class="screen"><img src="screenshots/14-filing-pack-preparation.png" alt="AI Tax Helper Filing Pack with blockers and portal handoff checklist"><div class="caption">Filing Pack: read-only dues, review gates, challan/proof context, and a manual portal-handoff checklist.</div></div>
+          <div class="grid">
+            <div class="card"><h3>Filing Control & follow-up</h3><p>Filing state transitions are explicit and audited. Approval trust, recipient readiness, acknowledgement, verification, revised-return history, and filing follow-up/season-control cases remain separate review signals. A reviewed delivery draft can be created, reviewed, deleted, or sent only when the trusted actor and capability gate permit it; it is never a portal-submission shortcut.</p></div>
+            <div class="card"><h3>Filing Pack & CA Review</h3><p>The read-only Filing Pack brings reviewed draft facts, dues/refund state, Schedule IT challans, proofs, blockers, and portal handoff together. Capital Gains and TDS/TCS workbenches require explicit CA review and acceptance. ITR Preparation Object and CA Review Workbench provide drill-downs, review queues, cited statutory evidence, and copy-only review packets.</p></div>
+            <div class="card"><h3>ITR Filing Sessions & JSON</h3><p>Filing sessions distinguish real client data from synthetic dry runs, preserve an audit chain, and require preparation validation followed by CA review. Where an exact bundled AY/form export lane is available, JSON validation saves a local file only. Saving JSON does not open a portal, upload, submit, pay, handle OTP/CAPTCHA, or e-verify.</p></div>
+            <div class="card"><h3>Workpapers & edge handling</h3><p>Filing Edge Readiness, Manual Edge Checklist, Prior-Year Reliance Review, Filing Follow-up & Season Control, Workpaper Binder, and Migration Preview are review-first tools. They surface manual-handling cases, comparisons, exceptions, local citations, and packets without treating a review result as filing readiness or accepting a migration automatically.</p></div>
+          </div>
+          <div class="screen"><img src="screenshots/15-filing-edge-binder.png" alt="AI Tax Helper Filing Edge Readiness matrix"><div class="caption">Filing Edge Readiness: return-form/period constraints and manual CA checks stay explicit instead of being silently inferred.</div></div>
+          <div class="callout warn"><strong>Exact-scope rule</strong><br>Return capability and export behavior are exact AY/form decisions. If the displayed work file does not have a matching supported lane, keep it in CA review or manual handling; never infer support from a similar year or form.</div>
+          <div class="feedback"><strong>Ask the participant</strong><p>“Which blocker would stop you first?” “Can you tell the difference between a local review pack, an ITR JSON file, and an official filing?” “What evidence would you need before recording client approval?”</p></div>
+        </section>
+
+        <section id="gst">
+          <h2>9. GST reconciliation and filing review</h2>
+          <p class="lede">GST mode compares persisted portal artifacts with purchase-register evidence and turns differences into auditable review work.</p>
+          <div class="screen"><img src="screenshots/09-gst-reconciliation.png" alt="AI Tax Helper GST Reconciliation screen"><div class="caption">GST Reconciliation: client selection, ITC summary, mismatch desk, and portal import entry point.</div></div>
+          <ol class="steps"><li>Switch the sidebar mode from Income Tax to <strong>GST</strong>.</li><li>Open <strong>GST Recon</strong>.</li><li>Select the client and GST period.</li><li>Import or select GSTR-2B and purchase-register evidence.</li><li>Run reconciliation.</li><li>Review matched, mismatch, missing-in-books, and missing-in-GSTR-2B rows.</li><li>Enable actions explicitly before accepting a tolerance or creating vendor follow-up.</li></ol>
+          <div class="callout warn"><strong>Stale-source behavior</strong><br>If source documents change after reconciliation, prior results become stale. Actions and mismatch export should wait until reconciliation is rerun.</div>
+          <div class="feedback"><strong>Ask the participant</strong><p>“What does Ready to Claim mean to you?” “What would you do when the source is stale?” “Is the difference between a review signal and a filing result clear?”</p></div>
+          <h3>GST Filing Completion</h3>
+          <p>Back in Client Detail’s GST mode, select the GST period and create a GST filing control explicitly. The panel tracks status, GSTR-1/GSTR-3B/GSTR-2B evidence, reconciliation freshness, GST payment proof, blockers, and the manual portal-handoff checklist.</p>
+          <div class="screen"><img src="screenshots/20-gst-filing-control.png" alt="AI Tax Helper GST Filing panel with a selected fictional client and GST period"><div class="caption">GST Filing: a missing filing control stays visible as an empty review state until the CA explicitly creates it.</div></div>
+          <div class="callout warn"><strong>GST boundary</strong><br>Generate GST Filing Pack only after the required evidence and proofs are reviewed. The app does not calculate an official GST return, create a GSTN/GSP payload, submit a return, automate OTP/CAPTCHA, or pay government dues.</div>
+        </section>
+
+        <section id="portal">
+          <h2>10. Portal Assist and local client requests</h2>
+          <p class="lede">Portal Assist is a CA-controlled manual handoff surface. It supports explicit portal sessions and artifact capture without hidden submission automation.</p>
+          <div class="screen"><img src="screenshots/06-portal-assist.png" alt="AI Tax Helper Portal Assist drawer"><div class="caption">Portal Assist: provider selection, local credential controls, session readiness, and explicit download boundary.</div></div>
+          <ol class="steps"><li>Open a client in Client Detail.</li><li>Select <strong>Portal Assist</strong>.</li><li>Choose Income Tax or GST.</li><li>Use saved credentials or the one-session option only if appropriate.</li><li>Open the official portal window manually.</li><li>Complete login, OTP, CAPTCHA, and portal actions yourself.</li><li>Refresh detected downloads and import only artifacts you explicitly choose.</li></ol>
+          <div class="callout warn"><strong>Never promise</strong><br>Portal Assist does not submit returns, upload filings, perform e-verification, automate OTP/CAPTCHA, or make government payments.</div>
+          <h3>Client Request Portal</h3>
+          <p>Use the separate <strong>Client Portal</strong> button in Client Detail to stage and track local document or approval requests for the selected Income Tax or GST period. This reuses the durable client-promise history and remains visible read-only for closed periods.</p>
+          <div class="screen"><img src="screenshots/19-client-request-portal.png" alt="AI Tax Helper local Client Request Portal drawer"><div class="caption">Client Request Portal: a local document/approval queue with request staging, status counts, history, and recovery review.</div></div>
+          <div class="callout warn"><strong>Request boundary</strong><br>The Client Request Portal does not send WhatsApp or email, sync contacts, upload files, authenticate a client, or establish a remote client portal. It stages local requests until the CA records the outcome.</div>
+          <div class="feedback"><strong>Ask the participant</strong><p>“What actions do you believe this drawer can perform?” “Do the credential and download boundaries feel clear?” “Where would you want an audit trail?”</p></div>
+        </section>
+
+        <section id="operations">
+          <h2>11. Client operations and period control</h2>
+          <p class="lede">These panels keep the practical work around a filing visible: people, promises, money, deadlines, notices, evidence search, and closing a period.</p>
+          <div class="grid">
+            <div class="card"><h3>Cited Document Search</h3><p>In Client Detail Documents, consent to search the exact client-period scope. Results are local, deterministic citations with redacted excerpts and row/page/box references where available. Changing the scope or revoking consent clears old results. Search never accepts a fact or calls an AI provider.</p></div>
+            <div class="card"><h3>Ownership & team review</h3><p>Ownership shows the current owner, assignee, reviewer, priority, due date, and blocked reason in a solo-first or team-aware work file. Firm roles are local practice guardrails and audit context; they are not a login, HR, or remote-authorisation system.</p></div>
+          </div>
+          <div class="screen"><img src="screenshots/16-deadlines-notices.png" alt="AI Tax Helper deadlines and Notice Tracker panels"><div class="caption">Deadlines and Notice Tracker: period-scoped deadline controls, notice intake, response dates, linked source documents, and action work.</div></div>
+          <div class="grid">
+            <div class="card"><h3>Deadlines & notices</h3><p>Deadline Control keeps local date/owner/priority/status signals; Notice Tracker records notice reference, section, source, received date, response/internal/extended dates, actions, and audit events. Local due dates inform attention but are not an authoritative government calendar.</p></div>
+            <div class="card"><h3>Relationship Memory & promises</h3><p>Relationship Memory keeps preferred channel, responsiveness, risk, special handling, primary contact, and interaction notes. Promises record who promised what and when; a relationship note can create a promise or work item only when the selected period is writable.</p></div>
+          </div>
+          <div class="screen"><img src="screenshots/17-relationship-promises-money.png" alt="AI Tax Helper Relationship Memory, Promises, and Money Follow-up panels"><div class="caption">Relationship, Promises, and Money: local operational follow-up around the selected client and period.</div></div>
+          <div class="grid">
+            <div class="card"><h3>Money Follow-up</h3><p>Track professional fees, tax/GST/demand payments, refunds, proof links, challan details, reminders, and event history. Government payment proof can block filing; fees and refunds remain operational follow-up. This is not invoicing, bank reconciliation, payment processing, or accounting software.</p></div>
+            <div class="card"><h3>Period selection & close</h3><p>Period selectors keep Income Tax and GST work separated. Period Close presents unresolved requirements, filing, promises, money, and deadline warnings plus carry-forward review. Closing makes ordinary period work read-only; reopening is an explicit control.</p></div>
+          </div>
+          <div class="screen"><img src="screenshots/18-period-close.png" alt="AI Tax Helper Period Close panel for a fictional client"><div class="caption">Period Close: review explicit warnings and carry-forward checks before closing a work file.</div></div>
+          <div class="feedback"><strong>Ask the participant</strong><p>“Where would you look for a client promise versus a fee follow-up?” “Do local deadline and notice signals look different enough from official portal status?” “What should prevent a period from being closed?”</p></div>
+        </section>
+
+        <section id="settings">
+          <h2>12. Settings, AI, and data safety</h2>
+          <p class="lede">Settings contains local practice preferences, providers, portal readiness, backup/restore, appearance, tours, and tax-rule status.</p>
+          <div class="screen"><img src="screenshots/10-settings.png" alt="AI Tax Helper Settings screen"><div class="caption">Settings: profile, firm, AI/provider, portal gateway, data safety, appearance, tours, and tax rules.</div></div>
+          <div class="screen"><img src="screenshots/21-data-backups-and-tours.png" alt="AI Tax Helper Data and Backups settings with guided tours"><div class="caption">Data & Backups: local work-file backup/restore/import/export actions and replayable product tours.</div></div>
+          <div class="grid">
+            <div class="card"><h3>Profile, firm & members</h3><p>Maintain practitioner and firm information, local firm members, roles, and owner/reviewer context. The identity-broker and acting-as controls support audit discipline; they are not a replacement for real authentication or remote collaboration.</p></div>
+            <div class="card"><h3>AI & providers</h3><p>Configure BYOK providers or local-model mode. AI policy controls can restrict providers, redact identifiers, limit usage, and expose local audit context.</p></div>
+            <div class="card"><h3>Portal Gateway</h3><p>Portal Assist remains available as the manual route. Official API is a readiness and evidence-review surface: it stays blocked until prerequisites are met and never becomes a hidden submission pipeline.</p></div>
+            <div class="card"><h3>Data, appearance & tours</h3><p>Create local backups, restore after validation, export/import portable work files, choose appearance preferences, and replay the Surface or Client File tour. Portable bundles are local, unencrypted client-data folders; treat them accordingly.</p></div>
+            <div class="card"><h3>Tax Rules</h3><p>Review installed FY rule versions and update status. Unknown or unsupported rule years should require manual review rather than fallback to a nearby year.</p></div>
+          </div>
+          <div class="feedback"><strong>Ask the participant</strong><p>“What would you expect to be saved locally?” “What would you never want sent to an AI provider?” “Which backup warning would you want before continuing?”</p></div>
+        </section>
+
+        <section id="coverage">
+          <h2>13. Complete feature coverage</h2>
+          <p class="lede">This guide maps every current implementation-grounded flow in <code>docs/app-behavior.md</code>. Screenshots are representative views, not a claim that every action has been manually exercised in the same session.</p>
+          <div class="callout"><strong>How to read this matrix</strong><br>Use it as the script index for end-to-end UX sessions. “Review-only” means the feature deliberately informs a CA decision without changing a filing, sending a message, or acting on an external portal.</div>
+          <div class="table-wrap coverage">
+            <table>
+              <thead><tr><th>Implementation flow</th><th>Guide section</th><th>What to test with a user</th></tr></thead>
+              <tbody>
+                <tr><td>First-Run Guided Tour</td><td><a href="#tour">First-run orientation</a></td><td>Orientation choice, optional profile, Surface/Client File tour replay, fictional-demo safety.</td></tr>
+                <tr><td>Practice Desk</td><td><a href="#practice-desk">Practice Desk</a></td><td>Queue comprehension, filters, firm/money/collaboration views, bulk import and season preview, request matrix, copy-only drafts.</td></tr>
+                <tr><td>Client Workspace</td><td><a href="#clients">Clients & onboarding</a></td><td>Registry search, workflow lanes, row-level next action, opening a client work file.</td></tr>
+                <tr><td>Onboard Client</td><td><a href="#clients">Clients & onboarding</a></td><td>Taxpayer shape, evidence, review, requirements, validation, and suggested workflow clarity.</td></tr>
+                <tr><td>Dossier Evidence & Facts</td><td><a href="#client-detail">Client Detail</a></td><td>Accept/reject evidence, fact edits/clears, stakeholder records, requirement reopening, auditability.</td></tr>
+                <tr><td>Documents</td><td><a href="#documents">Documents & evidence</a></td><td>Local ingestion, parse status, citations, warnings, client/period context, deliberate tax-draft action.</td></tr>
+                <tr><td>Income Tax Workspace</td><td><a href="#income-tax">Income Tax</a></td><td>Source versus computed facts, gaps, regime comparison, exact tax-rule boundary.</td></tr>
+                <tr><td>Filing Control</td><td><a href="#filing-review">Filing & workpapers</a></td><td>Explicit lifecycle, blockers, approval reliance, acknowledgement/verification, revised returns, reviewed delivery gate.</td></tr>
+                <tr><td>Filing Pack</td><td><a href="#filing-review">Filing & workpapers</a></td><td>Read-only pack, dues/proof/challan context, Capital Gains/TDS-TCS CA review, review packet.</td></tr>
+                <tr><td>ITR Filing Sessions</td><td><a href="#filing-review">Filing & workpapers</a></td><td>Real versus synthetic classification, immutable audit history, manual-handoff boundary.</td></tr>
+                <tr><td>Workpaper Binder</td><td><a href="#filing-review">Filing & workpapers</a></td><td>Unified exception register, cited source routing, AI/portal evidence framing, copy-only binder.</td></tr>
+                <tr><td>Prior-Year Reliance Review</td><td><a href="#filing-review">Filing & workpapers</a></td><td>Movement signals, “chase first” guidance, prior-period citations without false readiness.</td></tr>
+                <tr><td>Filing Edge Readiness</td><td><a href="#filing-review">Filing & workpapers</a></td><td>Unsupported/manual lanes, exact AY/form constraints, manual checklist and wording.</td></tr>
+                <tr><td>Filing Follow-up & Season Control</td><td><a href="#filing-review">Filing & workpapers</a></td><td>Defective/revised/rectification/e-verification cases, due-date pressure, review-only handling.</td></tr>
+                <tr><td>Migration Preview & Acceptance</td><td><a href="#filing-review">Filing & workpapers</a></td><td>Previewed control totals, blocker visibility, explicit CA-reviewed acceptance and rollback expectations.</td></tr>
+                <tr><td>Portal Assist</td><td><a href="#portal">Portal & requests</a></td><td>Credential/session expectations, official-window handoff, artifact import, no-submit/OTP boundary.</td></tr>
+                <tr><td>GST Reconciliation</td><td><a href="#gst">GST</a></td><td>GSTR-2B/books comparison, stale inputs, mismatch decisions, vendor-follow-up export framing.</td></tr>
+                <tr><td>GST Filing Completion</td><td><a href="#gst">GST</a></td><td>Explicit control creation, evidence/proof blockers, status lifecycle, manual handoff checklist.</td></tr>
+                <tr><td>Cited Document Search</td><td><a href="#operations">Client operations</a></td><td>Consent, strict client-period scope, redacted citations, no fact mutation.</td></tr>
+                <tr><td>Money Follow-up</td><td><a href="#operations">Client operations</a></td><td>Fee/payment/refund differentiation, proof/challan data, reminders, event history, period scope.</td></tr>
+                <tr><td>Client Promises</td><td><a href="#operations">Client operations</a></td><td>Who promised what and when, Practice Desk effects, closed-period behavior.</td></tr>
+                <tr><td>Client Request Portal</td><td><a href="#portal">Portal & requests</a></td><td>Local staging, status changes, recovery summary, no remote client authentication or messaging.</td></tr>
+                <tr><td>Relationship Memory</td><td><a href="#operations">Client operations</a></td><td>Contact/channel/risk fields, interaction notes, linked follow-up creation.</td></tr>
+                <tr><td>Team Ownership & Review</td><td><a href="#operations">Client operations</a></td><td>Owner/assignee/reviewer language, local role guardrails, workload and review queues.</td></tr>
+                <tr><td>Deadline Control</td><td><a href="#operations">Client operations</a></td><td>Priority, responsibility, local deadline signals, close/reopen expectations.</td></tr>
+                <tr><td>Notice Tracker</td><td><a href="#operations">Client operations</a></td><td>Notice intake, source linkage, response/action dates, follow-up visibility.</td></tr>
+                <tr><td>Period Selection & Close</td><td><a href="#operations">Client operations</a></td><td>ITR/GST separation, carry-forward review, close warnings, read-only protection.</td></tr>
+                <tr><td>Settings</td><td><a href="#settings">Settings & safety</a></td><td>Profile/firm, AI policy, gateway readiness, backups, imports, appearance, tours, tax rules.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="feedback">
+          <h2>14. Feedback worksheet</h2>
+          <p class="lede">Use this lightweight worksheet during moderated sessions or send the page to prospective users. Keep observations separate from interpretation.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Capture</th><th>Example</th><th>Why it matters</th></tr></thead>
+              <tbody>
+                <tr><td>Task outcome</td><td>Completed / partial / blocked</td><td>Shows whether the user reached the intended goal.</td></tr>
+                <tr><td>Wrong path</td><td>Opened GST when looking for Income Tax</td><td>Reveals navigation or terminology problems.</td></tr>
+                <tr><td>Hesitation</td><td>Paused before accepting extracted PAN</td><td>Shows trust, evidence, and explainability gaps.</td></tr>
+                <tr><td>Boundary confusion</td><td>Expected Portal Assist to submit</td><td>Flags safety copy and expectation risk.</td></tr>
+                <tr><td>User language</td><td>“I need the client’s missing documents first.”</td><td>Feeds labels, next actions, and future requirements.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="card" style="margin-top:20px">
+            <label for="persona">Persona / role</label>
+            <select id="persona"><option>Senior CA</option><option>Beginner CA</option><option>Beginner CS</option><option>Other practice user</option></select>
+            <label for="task">Task tested</label>
+            <input id="task" placeholder="Example: onboard a salaried client and review ITR-1 requirements">
+            <label for="notes">Observed feedback</label>
+            <textarea id="notes" placeholder="What did the user try? Where did they hesitate? What did they expect? What should change?"></textarea>
+            <div class="button-row"><button type="button" id="copy-feedback">Copy feedback</button><button type="button" class="secondary" id="clear-feedback">Clear</button><span class="small" id="feedback-status" aria-live="polite"></span></div>
+          </div>
+        </section>
+
+        <footer class="footer">Guide scope: current implementation-grounded workflows documented in <code>docs/app-behavior.md</code>. Synthetic screenshots contain no real client data. Re-test after meaningful UI or workflow changes.</footer>
+      </div>
+    </main>
+  </div>
+  <script>
+    const persona = document.querySelector('#persona');
+    const task = document.querySelector('#task');
+    const notes = document.querySelector('#notes');
+    const status = document.querySelector('#feedback-status');
+    document.querySelector('#copy-feedback').addEventListener('click', async () => {
+      const text = ['Persona: ' + persona.value, 'Task: ' + task.value, 'Observed feedback:', notes.value].join('\n');
+      try {
+        await navigator.clipboard.writeText(text);
+        status.textContent = 'Copied.';
+      } catch {
+        status.textContent = 'Copy unavailable; select the text manually.';
+      }
+    });
+    document.querySelector('#clear-feedback').addEventListener('click', () => {
+      task.value = '';
+      notes.value = '';
+      status.textContent = 'Cleared.';
+    });
+  </script>
+</body>
+</html>
