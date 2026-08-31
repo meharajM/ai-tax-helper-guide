@@ -1,15 +1,28 @@
 # AI Tax Helper Product Guide
 
-Static tutorial page for prospective CA/CS users and moderated UX-feedback sessions. It maps current implementation-grounded flows in `docs/app-behavior.md`, including the unified File ITR/File GST entry, document-first new-client Evidence → Extract → Shape onboarding, existing-client period resumption, HUF Karta/member review and supported reviewed-base export, advanced Client Detail panels, operational controls, and their intentional no-submit/no-send boundaries.
+Screenshot-led, end-to-end user-flow guide for CA/CS practice teams. The home page is a flow hub; each linked page follows one user goal from entry to review or the manual portal boundary.
 
-Public site: <https://meharajm.github.io/ai-tax-helper-guide/> (published from the dedicated public `ai-tax-helper-guide` repository).
+Public site: <https://meharajm.github.io/ai-tax-helper-guide/> (published from this repository).
+
+## Flow pages
+
+- First run and orientation
+- New client — Income Tax (Evidence → Extract → Shape)
+- New client — GST
+- Combined and recurring work
+- HUF, evidence, and client detail
+- Filing review and dry run
+- Portal handoff and security
+- Close, reopen, and recovery
+
+The flow matrix on the home page maps the journeys to the packaged Electron scenario IDs. Fresh current-UI captures live under `screenshots/flows/`; older synthetic screenshots remain where they document later states that are difficult to reproduce in one clean run. All screenshots contain no real client data.
 
 Open `index.html` directly, or serve this folder as a static site:
 
 ```sh
-python3 -m http.server 4173 --directory docs/qa/app-guide
+python3 -m http.server 4173
 ```
 
-The page uses only relative assets and has no build step or backend. Screenshots are synthetic and contain no real client data. They are representative states, not an assertion that every action is automated or ready for production portal use. The guide was last synchronized with the app on 31 Aug 2026. The feedback worksheet copies a structured note to the clipboard; it does not transmit feedback anywhere.
+The site uses only relative assets and has no build step or backend. Screenshots are representative implementation states, not a promise that every action is automated or ready for production portal use. Official login, upload, payment, OTP/CAPTCHA, submission, and e-verification remain CA-controlled outside the app.
 
-For a repository fork, update the canonical URL, Open Graph URLs, `robots.txt`, and `sitemap.xml` in `index.html` and the adjacent static files before publishing.
+The guide was last synchronized with the app on 31 Aug 2026. For a repository fork, update the canonical URL, Open Graph URLs, `robots.txt`, and `sitemap.xml` before publishing.
