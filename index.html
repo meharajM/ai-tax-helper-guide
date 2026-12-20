@@ -3,73 +3,91 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="End-to-end AI Tax Helper flows for CA and CS practice teams: new client, recurring, HUF, GST, filing review, portal handoff, recovery, and safety.">
+  <meta name="description" content="AI TaxBench is a local-first workbench for Indian CA and CS teams. See how client files, evidence, Income Tax, GST, review and manual portal handoff fit together.">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <meta name="theme-color" content="#11262d">
   <link rel="canonical" href="https://meharajm.github.io/ai-tax-helper-guide/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="AI Tax Helper">
-  <meta property="og:title" content="AI Tax Helper | End-to-End User Flows">
-  <meta property="og:description" content="Screenshot-led end-to-end journeys for current AI Tax Helper workflows.">
+  <meta property="og:site_name" content="AI TaxBench">
+  <meta property="og:title" content="AI TaxBench | Product introduction and user flows">
+  <meta property="og:description" content="Understand the problem, the local work file, and the Income Tax and GST workflows through short walkthroughs.">
   <meta property="og:url" content="https://meharajm.github.io/ai-tax-helper-guide/">
   <meta property="og:image" content="https://meharajm.github.io/ai-tax-helper-guide/screenshots/flows/01-unified-itr-entry.png">
   <meta property="og:image:alt" content="AI Tax Helper unified Income Tax filing entry">
-  <title>AI Tax Helper | End-to-End User Flows</title>
+  <title>AI TaxBench | Product introduction and user flows</title>
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "AI Tax Helper: End-to-End User Flows",
-      "description": "Implementation-grounded, screenshot-led end-to-end workflows for AI Tax Helper.",
+      "headline": "AI TaxBench: Product Introduction and User Flows",
+      "description": "Product introduction and screenshot-led workflows for AI TaxBench (AI Tax Helper prototype).",
       "url": "https://meharajm.github.io/ai-tax-helper-guide/",
-      "dateModified": "2026-08-31",
+      "dateModified": "2026-12-20",
       "inLanguage": "en-IN",
       "isAccessibleForFree": true,
-      "author": { "@type": "Organization", "name": "AI Tax Helper" },
-      "publisher": { "@type": "Organization", "name": "AI Tax Helper" }
+      "author": { "@type": "Organization", "name": "AI TaxBench" },
+      "publisher": { "@type": "Organization", "name": "AI TaxBench" }
     }
   </script>
 </head>
 <body>
   <div class="shell">
     <aside class="sidebar" aria-label="Flow navigation">
-      <div class="brand"><span class="brand-mark">⚖</span><span>AI Tax Helper</span></div>
-      <div class="eyebrow">E2E user guide</div>
+      <div class="brand"><span class="brand-mark">⚖</span><span>AI TaxBench</span></div>
+      <div class="eyebrow">Product &amp; workflow guide</div>
       <nav>
         <a href="#start">Start here</a>
-        <a href="#flows">All user flows</a>
-        <a href="#coverage">Scenario coverage</a>
+        <a href="#watch">Watch the walkthroughs</a>
+        <a href="#flows">Explore user flows</a>
+        <a href="#coverage">Technical coverage</a>
       </nav>
-      <div class="side-note">Current implementation flows. Screenshots are captured or synthetic and contain no real client data. Every journey stops at CA-controlled review or manual handoff.</div>
+      <div class="side-note">AI TaxBench is the public product name. Some prototype screens still say AI Tax Helper. Screens use fictional examples and no real client data. Official filing stays with the professional.</div>
     </aside>
 
     <main>
       <header class="hero" id="start">
-        <div class="eyebrow">Product guide · flow edition</div>
-        <h1>Follow every filing journey end to end.</h1>
-        <p>Use one page per user goal. Each page shows the starting point, the exact route, the evidence to verify, and the boundary that must remain clear.</p>
+        <div class="eyebrow">For Indian CA and CS practice teams</div>
+        <h1>Keep the whole client work file in view.</h1>
+        <p>AI TaxBench brings a client, filing period, source documents, open questions and review decisions into one local workbench. See the product in a short introduction, then follow the workflows feature by feature.</p>
         <div class="hero-meta">
-          <span class="pill">CA / CS practice teams</span>
-          <span class="pill">8 flow pages</span>
-          <span class="pill">29 Electron scenarios</span>
-          <span class="status">Last verified: 31 Aug 2026 · screenshots refreshed</span>
+          <span class="pill">Income Tax &amp; GST</span>
+          <span class="pill">Local-first evidence review</span>
+          <span class="status">Guide reviewed: 20 Dec 2026</span>
         </div>
       </header>
 
       <div class="content">
         <section>
-          <div class="callout"><strong>How to use these pages</strong><br>For a walkthrough, follow the numbered route. For research, give only the user goal and observe discovery, period awareness, evidence decisions, recovery, and whether the local/manual boundary is understood. Screenshots show representative states, not a promise that the app files, submits, pays, messages, or e-verifies.</div>
+          <h2>Why this workbench exists</h2>
+          <p class="lede">A practice can have one client's documents in folders, a due date in a spreadsheet, an approval in chat and a portal artifact somewhere else. The hard part is knowing which fact belongs to which client and period, what supports it, and who owns the next action.</p>
           <div class="grid">
-            <div class="card"><h3>Core rule</h3><p>Start from <strong>File ITR</strong> or <strong>File GST</strong>. New clients work across four tabs: <strong>1 Shape → 2 Evidence → 3 Review → 4 Requirements</strong>. Existing clients choose the exact period before documents or review.</p></div>
-            <div class="card"><h3>Safety rule</h3><p>Accepted evidence, computed values, reviewed packs, portal artifacts, and official filings are different states. The CA decides what becomes authoritative and what happens outside the app.</p></div>
+            <div class="card"><h3>Work by client and period</h3><p>Start from <strong>File ITR</strong> or <strong>File GST</strong>. New-client intake opens at <strong>Evidence</strong>; then confirm the client in Shape, review facts, and resolve requirements. Returning clients choose the exact period before continuing.</p></div>
+            <div class="card"><h3>Keep professional control</h3><p>Extraction suggests facts for review. The CA decides what becomes authoritative. Filing packs are local preparation; official portal login, payment, submission and e-verification remain manual.</p></div>
+          </div>
+        </section>
+
+        <section id="watch">
+          <h2>Watch the product in context</h2>
+          <p class="lede">Start with the one-minute overview. Then choose a short feature walkthrough for the work you need to understand. These narrated videos use fictional, representative prototype screens; they do not show a live filing or a current-build test run.</p>
+          <div class="video-frame"><video controls preload="none" poster="videos/overview-thumbnail.jpg" aria-label="AI TaxBench product overview video"><source src="videos/overview.mp4" type="video/mp4"><track kind="captions" src="videos/overview.vtt" srclang="en" label="English" default>Your browser does not support video. <a href="videos/overview.mp4">Download the overview</a>.</video></div>
+          <p class="video-note">Overview · about 51 seconds · English narration and captions. <a href="videos/overview.mp4">Download the video</a>.</p>
+          <div class="grid video-links">
+            <a class="card card-link" href="flows/first-run.html#watch"><h3>First run</h3><p>Orientation, practice context and navigation.</p><span>Watch feature walkthrough →</span></a>
+            <a class="card card-link" href="flows/new-client-itr.html#watch"><h3>New client Income Tax</h3><p>Evidence, identity, review and Filing Pack.</p><span>Watch feature walkthrough →</span></a>
+            <a class="card card-link" href="flows/new-client-gst.html#watch"><h3>New client GST</h3><p>GST sources, period and reconciliation.</p><span>Watch feature walkthrough →</span></a>
+            <a class="card card-link" href="flows/combined-recurring.html#watch"><h3>Recurring clients</h3><p>Separate Income Tax and GST periods.</p><span>Watch feature walkthrough →</span></a>
+            <a class="card card-link" href="flows/huf-and-evidence.html#watch"><h3>HUF and evidence</h3><p>Client identity and source-linked review.</p><span>Watch feature walkthrough →</span></a>
+            <a class="card card-link" href="flows/filing-review.html#watch"><h3>Filing review</h3><p>Control state, blockers and local pack.</p><span>Watch feature walkthrough →</span></a>
+            <a class="card card-link" href="flows/portal-handoff.html#watch"><h3>Portal handoff</h3><p>Selected artifacts and the manual boundary.</p><span>Watch feature walkthrough →</span></a>
+            <a class="card card-link" href="flows/close-recovery.html#watch"><h3>Close and recovery</h3><p>Intentional close, backup and resume.</p><span>Watch feature walkthrough →</span></a>
           </div>
         </section>
 
         <section id="flows">
           <h2>All user flows</h2>
-          <p class="lede">Open the journey that matches the user goal. Every current packaged Electron scenario is mapped below; supporting GST-E2E and HUF-editor references are labelled separately.</p>
+          <p class="lede">Open the journey that matches your goal. Each page shows what to inspect and where professional review is required. The prototype screenshots use fictional examples.</p>
           <div class="grid three">
             <a class="card card-link" href="flows/first-run.html"><h3>1. First run & orientation</h3><p>Choose orientation, profile, tours, and safe navigation.</p><span class="scenario">first-run-tour · anatomy-tour</span></a>
             <a class="card card-link" href="flows/new-client-itr.html"><h3>2. New client — Income Tax</h3><p>Document-first ITR onboarding through Tax Draft, review, and Filing Control.</p><span class="scenario">7 scenarios</span></a>
@@ -84,7 +102,7 @@
 
         <section id="coverage">
           <h2>Scenario coverage</h2>
-          <p class="lede">Use this matrix to select a flow page during QA or moderated research. IDs match the packaged Electron runner.</p>
+          <p class="lede">For reviewers and researchers, this matrix maps the guide's original flow coverage to Electron scenario IDs. It is a guide to test selection, not a fresh validation result.</p>
           <div class="table-wrap">
             <table>
               <thead><tr><th>Flow page</th><th>User goal</th><th>Scenario IDs</th></tr></thead>
@@ -104,7 +122,7 @@
 
         <section>
           <div class="callout warn"><strong>Manual boundary</strong><br>Every flow ends with local review material or evidence capture. Official portal login, upload, payment, OTP, CAPTCHA, submission, and e-verification remain CA-controlled outside the app.</div>
-          <div class="footer">Guide synchronized with the implementation on 31 Aug 2026. Screenshots captured live from v0.1.5 renderer. Synthetic screenshots contain no real client data. See the <a href="https://github.com/meharajM/ai-tax-helper-guide/commit/63105ac5368c42f1b74422d4090144c59632bf8a">guide history</a> for the prior content sync.</div>
+          <div class="footer">Product story reviewed 20 Dec 2026 against the current product and app-behavior documents. The screen library was captured or synthesized for the earlier guide; it is representative, not a live run of the current build. No real client data appears in the walkthroughs. <a href="https://github.com/meharajM/ai-tax-helper-guide">Guide source and history</a>.</div>
         </section>
       </div>
     </main>

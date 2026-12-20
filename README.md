@@ -1,6 +1,6 @@
-# AI Tax Helper Product Guide
+# AI TaxBench Product Guide
 
-Screenshot-led, end-to-end user-flow guide for CA/CS practice teams. The home page is a flow hub; each linked page follows one user goal from entry to review or the manual portal boundary.
+Product introduction and screenshot-led user-flow guide for Indian CA/CS practice teams. AI TaxBench is the public product name; older prototype screens still say AI Tax Helper. The home page explains the problem and workbench, and each linked page follows one user goal through review or manual portal handoff.
 
 Public site: <https://meharajm.github.io/ai-tax-helper-guide/> (published from this repository).
 
@@ -15,7 +15,9 @@ Public site: <https://meharajm.github.io/ai-tax-helper-guide/> (published from t
 - Portal handoff and security
 - Close, reopen, and recovery
 
-The flow matrix on the home page maps the journeys to the packaged Electron scenario IDs. Fresh current-UI captures live under `screenshots/flows/`; older synthetic screenshots remain where they document later states that are difficult to reproduce in one clean run. All screenshots contain no real client data.
+The flow matrix on the home page maps journeys to the guide's original Electron scenario IDs. The screenshot library was captured or synthesized for the earlier guide; it is representative and is not evidence of a current live run. No screenshot contains real client data.
+
+The guide includes one narrated product overview and eight captioned feature walkthroughs under `videos/`. They use fictional screen examples and a synthetic Indian English voice. The HTML5 players work on GitHub Pages without an external account or tracking script; the downloadable MP4 and caption files are public.
 
 Open `index.html` directly, or serve this folder as a static site:
 
@@ -25,4 +27,4 @@ python3 -m http.server 4173
 
 The site uses only relative assets and has no build step or backend. Screenshots are representative implementation states, not a promise that every action is automated or ready for production portal use. Official login, upload, payment, OTP/CAPTCHA, submission, and e-verification remain CA-controlled outside the app.
 
-The guide was last synchronized with the app on 31 Aug 2026. For a repository fork, update the canonical URL, Open Graph URLs, `robots.txt`, and `sitemap.xml` before publishing.
+The product story was reviewed against product and app-behavior documents on 20 Dec 2026. For a repository fork, update the canonical URL, Open Graph URLs, `robots.txt`, and `sitemap.xml` before publishing.
